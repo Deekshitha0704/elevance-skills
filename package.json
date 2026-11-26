@@ -1,0 +1,14 @@
+{
+  "name": "instagram-clone-all",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "instagram_clone-main/client",
+    "instagram_clone-main/server"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=client",
+    "build": "npm run build --workspace=client",
+    "start": "npm run start --workspace=client"
+  }
+}
