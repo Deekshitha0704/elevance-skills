@@ -10,6 +10,7 @@ dist/
 # Environment and secrets
 .env
 .env.*
+!**/.env.example
 
 # Logs and local tooling
 *.log
